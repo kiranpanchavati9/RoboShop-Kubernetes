@@ -13,7 +13,7 @@ variable instance_type {
 variable zone_id {
   description = "The Route 53 zone ID for the frontend application"
   type        = string
-  default     = "Z01214421PKKTLXAI5VN5"
+  default     = "Z06175121VLXG48PP14LQ"
 }
 
 variable components {
