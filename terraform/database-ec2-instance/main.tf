@@ -16,6 +16,7 @@ resource "aws_route53_record" "a-records" {
   name    = "${each.key}-dev"
   type    = "A"
   ttl     = 30
+  allow_overwrite = true
   records = [aws_instance.instances[each.key].private_ip]
 }
 
